@@ -1,6 +1,6 @@
 # investtal/mirrors
 
-Public mirror of pinned open-source toolchain artifacts used by Investtal CI, Bazel, and `mise`.
+Public mirror of pinned open-source toolchain artifacts used by Investtal.
 
 ## Structure
 
